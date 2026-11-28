@@ -1,0 +1,11 @@
+{
+    "model": "YOLO11n Classification",
+    "dataset": "Concrete Crack Images for Classification",
+    "evaluation_split": "clean_test",
+    "test_images": 597,
+    "accuracy": 0.9949748743718593,
+    "positive_precision": 0.9933333333333333,
+    "positive_recall": 0.9966555183946488,
+    "positive_f1_score": 0.994991652754591,
+    "note": "Exact duplicate images were removed across splits. Near-duplicate patches from the same source photographs may still occur."
+}
